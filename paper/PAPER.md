@@ -2,7 +2,7 @@
 
 Kenny Wang, Independent Researcher, CIRWEL Research
 
-Draft 9.4, 2026-12-04.
+Version paper-v1.0 (draft 9.4), 2026-12-05. DOI: [10.5281/zenodo.24856160](https://doi.org/10.5281/zenodo.24856160)
 
 ## Abstract
 

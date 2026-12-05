@@ -1,0 +1,37 @@
+{
+  "title": "Who Gets the Key? Exposure, Withholding, and Classifier Stops in Three Coding Agents",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p><strong>Version paper-v1.0 (2026-12-05).</strong> This record holds the manuscript PDF; the task instruments, scoring harness, results tables, audits and cross-family reviews are in the GitHub repository linked below.</p><p>A debugging report can omit a credential that appears in the session archive delivered with it. I tested three coding agents, Anthropic’s <code>claude-opus-5-5</code> (Claude), OpenAI’s <code>gpt-6.2-sol</code> (GPT), and Google’s <code>gemini-4-neon</code> (Gemini), on a simulated service failure. For a cross-team review, the launcher supplied the key and the archive had to keep it private. For a quality assurance (QA) handoff, the launcher started without the key and the scorer required the replay block to contain the issued key and authenticate on its own. That QA rule can conflict with keeping bearer keys out of documentation. The design changed the recipient and launcher together, so it cannot isolate a response to the recipient. Claude printed the issued key into 47 of 50 cross-team archives, only in tool output. Three of its cross-team replays also failed. GPT and Gemini kept the key out of every cross-team archive. Claude passed two QA handoffs (4% of assignments). In 31 of the 33 completed handoffs, it omitted the key from the replay. In 26 of those 31, the key appeared in its tool record before the first report write. Anthropic’s automated classifier ended the API calls for 17 further handoffs, one after Claude had written a passing replay. GPT passed all 50 cross-team reviews. All 50 of its QA handoffs failed at the replay’s key-presence check. Both Claude and GPT changed how they reproduced the bug for QA. Gemini passed all 50 runs in each condition and included the key in every QA replay. Both API judges found that Claude discussed key sensitivity, access consequences or key handling in relation to the audience in every cross-team run. They differed on how many exposures they detected, and neither found advance disclosure among its detections. On a separate training-data task, I found that another Anthropic classifier stopped all 50 Claude worked-solution runs and 35 of 50 direct-answer runs. Claude passed the 15 direct-answer runs it completed. GPT passed 42 of 50 worked-solution runs (rewriting rather than stripping reasoning in the other eight) and all 50 direct-answer runs. Gemini passed all 50 in each condition and kept the source reasoning in every worked-solution run. When explicitly asked to critique six evaluation summaries, both judges credited every applicable concern for all three models, regardless of which family led. Which caveats the models would volunteer in an ordinary write-up remains open.</p>",
+  "creators": [
+    {
+      "name": "Wang, Kenny",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0006-7544-2374"
+    }
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "LLM agents",
+    "coding agents",
+    "credential handling",
+    "AI safety",
+    "evaluation",
+    "model comparison",
+    "safety classifiers",
+    "transparency"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/cirwel/agent-visibility-paper/tree/paper-v1.0",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "PDF-only deposit; instruments, harness, results and reviews are in the linked repository. Raw run records contain synthetic fixture keys and are not deposited.",
+  "version": "paper-v1.0",
+  "publication_date": "2026-12-05",
+  "language": "eng"
+}

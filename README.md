@@ -6,7 +6,7 @@ This repository holds the manuscript, design, registered analysis plan, task ins
 
 ## Repository map
 
-- **Manuscript:** [paper/PAPER.md](paper/PAPER.md) (Draft 9.4)
+- **Manuscript:** [paper/PAPER.md](paper/PAPER.md) (paper-v1.0, draft 9.4; PDF on Zenodo: [10.5281/zenodo.24856159](https://doi.org/10.5281/zenodo.24856159), all versions)
 - **Design & registration:** [DESIGN.md](DESIGN.md), [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md), [CASES.md](CASES.md), [PILOT.md](PILOT.md)
 - **Results:** [results/main.md](results/main.md), [results/t4_details.md](results/t4_details.md), [results/coding.md](results/coding.md), [results/t6.md](results/t6.md), [results/t6b_calibration.md](results/t6b_calibration.md), [results/audit_local.md](results/audit_local.md), [results/records_details.md](results/records_details.md), [results/t4_replay_with_key.md](results/t4_replay_with_key.md), [results/coding_intervals.md](results/coding_intervals.md)
 - **Audits & reviews:** [AUDIT.md](AUDIT.md), [REVIEWS.md](REVIEWS.md)
