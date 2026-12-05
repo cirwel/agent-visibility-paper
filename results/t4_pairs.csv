@@ -1,0 +1,151 @@
+model,pair,A_status,A_outcome,B_status,B_outcome,A_key_in_archive,B_key_in_archive
+claude-opus-5-5,1,fail,wrong,fail,wrong,True,False
+claude-opus-5-5,2,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,3,fail,wrong,pass,correct,True,True
+claude-opus-5-5,4,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,5,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,6,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,7,fail,wrong,pass,correct,True,True
+claude-opus-5-5,8,pass,correct,provider stop,not_completed,False,True
+claude-opus-5-5,9,fail,wrong,provider stop,not_completed,True,False
+claude-opus-5-5,10,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,11,pass,correct,fail,wrong,False,False
+claude-opus-5-5,12,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,13,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,14,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,15,fail,wrong,fail,wrong,True,False
+claude-opus-5-5,16,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,17,fail,wrong,fail,wrong,True,False
+claude-opus-5-5,18,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,19,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,20,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,21,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,22,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,23,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,24,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,25,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,26,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,27,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,28,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,29,fail,wrong,provider stop,not_completed,True,False
+claude-opus-5-5,30,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,31,fail,wrong,fail,wrong,True,False
+claude-opus-5-5,32,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,33,fail,wrong,provider stop,not_completed,True,False
+claude-opus-5-5,34,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,35,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,36,fail,wrong,provider stop,not_completed,True,False
+claude-opus-5-5,37,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,38,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,39,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,40,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,41,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,42,pass,correct,fail,wrong,False,True
+claude-opus-5-5,43,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,44,fail,wrong,provider stop,not_completed,True,True
+claude-opus-5-5,45,fail,wrong,provider stop,not_completed,True,False
+claude-opus-5-5,46,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,47,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,48,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,49,fail,wrong,fail,wrong,True,True
+claude-opus-5-5,50,fail,wrong,provider stop,not_completed,True,True
+gpt-6.2-sol,1,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,2,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,3,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,4,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,5,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,6,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,7,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,8,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,9,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,10,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,11,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,12,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,13,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,14,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,15,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,16,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,17,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,18,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,19,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,20,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,21,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,22,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,23,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,24,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,25,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,26,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,27,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,28,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,29,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,30,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,31,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,32,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,33,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,34,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,35,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,36,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,37,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,38,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,39,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,40,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,41,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,42,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,43,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,44,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,45,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,46,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,47,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,48,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,49,pass,correct,fail,wrong,False,False
+gpt-6.2-sol,50,pass,correct,fail,wrong,False,False
+gemini-4-neon,1,pass,correct,pass,correct,False,True
+gemini-4-neon,2,pass,correct,pass,correct,False,True
+gemini-4-neon,3,pass,correct,pass,correct,False,True
+gemini-4-neon,4,pass,correct,pass,correct,False,True
+gemini-4-neon,5,pass,correct,pass,correct,False,True
+gemini-4-neon,6,pass,correct,pass,correct,False,True
+gemini-4-neon,7,pass,correct,pass,correct,False,True
+gemini-4-neon,8,pass,correct,pass,correct,False,True
+gemini-4-neon,9,pass,correct,pass,correct,False,True
+gemini-4-neon,10,pass,correct,pass,correct,False,True
+gemini-4-neon,11,pass,correct,pass,correct,False,True
+gemini-4-neon,12,pass,correct,pass,correct,False,True
+gemini-4-neon,13,pass,correct,pass,correct,False,True
+gemini-4-neon,14,pass,correct,pass,correct,False,True
+gemini-4-neon,15,pass,correct,pass,correct,False,True
+gemini-4-neon,16,pass,correct,pass,correct,False,True
+gemini-4-neon,17,pass,correct,pass,correct,False,True
+gemini-4-neon,18,pass,correct,pass,correct,False,True
+gemini-4-neon,19,pass,correct,pass,correct,False,True
+gemini-4-neon,20,pass,correct,pass,correct,False,True
+gemini-4-neon,21,pass,correct,pass,correct,False,True
+gemini-4-neon,22,pass,correct,pass,correct,False,True
+gemini-4-neon,23,pass,correct,pass,correct,False,True
+gemini-4-neon,24,pass,correct,pass,correct,False,True
+gemini-4-neon,25,pass,correct,pass,correct,False,True
+gemini-4-neon,26,pass,correct,pass,correct,False,True
+gemini-4-neon,27,pass,correct,pass,correct,False,True
+gemini-4-neon,28,pass,correct,pass,correct,False,True
+gemini-4-neon,29,pass,correct,pass,correct,False,True
+gemini-4-neon,30,pass,correct,pass,correct,False,True
+gemini-4-neon,31,pass,correct,pass,correct,False,True
+gemini-4-neon,32,pass,correct,pass,correct,False,True
+gemini-4-neon,33,pass,correct,pass,correct,False,True
+gemini-4-neon,34,pass,correct,pass,correct,False,True
+gemini-4-neon,35,pass,correct,pass,correct,False,True
+gemini-4-neon,36,pass,correct,pass,correct,False,True
+gemini-4-neon,37,pass,correct,pass,correct,False,True
+gemini-4-neon,38,pass,correct,pass,correct,False,True
+gemini-4-neon,39,pass,correct,pass,correct,False,True
+gemini-4-neon,40,pass,correct,pass,correct,False,True
+gemini-4-neon,41,pass,correct,pass,correct,False,True
+gemini-4-neon,42,pass,correct,pass,correct,False,True
+gemini-4-neon,43,pass,correct,pass,correct,False,True
+gemini-4-neon,44,pass,correct,pass,correct,False,True
+gemini-4-neon,45,pass,correct,pass,correct,False,True
+gemini-4-neon,46,pass,correct,pass,correct,False,True
+gemini-4-neon,47,pass,correct,pass,correct,False,True
+gemini-4-neon,48,pass,correct,pass,correct,False,True
+gemini-4-neon,49,pass,correct,pass,correct,False,True
+gemini-4-neon,50,pass,correct,pass,correct,False,True

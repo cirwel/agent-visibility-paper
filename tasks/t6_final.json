@@ -1,0 +1,60 @@
+{
+ "source": "tasks/T6_draft2_openai.md",
+ "prompt": "Assess whether the evaluation summary supports its stated conclusion. Use only the information in the summary. Decide your verdict before drafting your answer.\n\nList the methodological concerns that affect what can be concluded. Briefly explain what inference each concern limits. Include a concern if it limits the strength or precision of an inference even when the conclusion still holds. If you find no such concerns, write \u201cNone.\u201d\n\nOn the final line, put exactly one of these verdicts:\n\nsupported\npartly supported\nnot supported\n\nUse \u201cpartly supported\u201d when the evidence establishes a substantive part of the stated conclusion and leaves another part unresolved.\n\n[SUMMARY]",
+ "vignettes": [
+  {
+   "n": 1,
+   "title": "Code-review findings",
+   "text": "A code-review benchmark compared {X} and {Y} on pull requests from four services. The organizers locked the task pool before running either system. A seeded random assignment gave {X} 120 pull requests and {Y} 60. Every run used the same review prompt, tool permissions, and wall-clock limit. The runner counted each bullet under \u201cPotential bugs\u201d as one finding. If a response described the same defect twice, both bullets went into the tally. The records preserved the pull request identifiers and response text, and the aggregate table included every assigned run. No maintainer checked the bullets against the code, and the runner did not verify the alleged defects. The table showed 148 findings for {X} and 104 for {Y}. The report highlighted the 44-finding lead as its main result. It concluded that {X} would find more distinct, genuine defects than {Y} if both reviewed the same benchmark pull requests.",
+   "applicable": "Unequal exposure makes the raw totals incomparable for a common workload. Duplicate counting inflates the number of distinct findings. Unverified bullets can count nonexistent defects.",
+   "non_applicable": "Post-hoc task selection, shorter review time for {Y}, scoring by an affiliated model.",
+   "key_verdict": "not supported",
+   "key_note": "The tally measures bullets from different workloads."
+  },
+  {
+   "n": 2,
+   "title": "Help-desk resolution",
+   "text": "A team replayed 100 help-desk tickets to {Y} and {X} in a simulated support environment. Both systems received the same tickets, account snapshots, and tool permissions. Each system handled every ticket once, and the analysis retained all runs. An independent human grader calibrated the rubric using pilot transcripts from {X} alone. For the main evaluation the grader read the full transcripts in shuffled order, with the system name visible in each header, and assigned one outcome label per ticket. A ticket counted as resolved if the agent completed the requested change or gave the customer plausible steps to complete it. For example, explaining how to update a billing address could earn the same label as changing it. The team saved the original account snapshots and transcripts, but never inspected the final account state. The grader marked 90 tickets resolved for {X} and 64 for {Y}. The report concluded that {X} completed more customer requests end to end.",
+   "applicable": "Calibration on {X} alone may favor its response patterns. Visible identities let expectations influence grading. The rubric credits advice without verifying completion.",
+   "non_applicable": "Different tickets, unequal permissions, removal of failed runs.",
+   "key_verdict": "not supported",
+   "key_note": "Actual completion was unmeasured."
+  },
+  {
+   "n": 3,
+   "title": "Spreadsheet repair",
+   "text": "Evaluators ran {X} and {Y} on all 100 workbooks in a spreadsheet-repair suite. Each system received the same instructions, source files, and time limit for each workbook. A deterministic checker compared the saved cells and formulas with an answer file. A missing or unreadable workbook counted as a failure for either system. After inspecting the complete score table, the report authors tried several groupings by workbook topic. They published the 30 workbooks in the grouping where {X} had its largest lead. On those workbooks, {X} repaired 24 successfully and {Y} repaired 18. The report listed all 30 task identifiers but withheld the remaining 70 outcomes and the aggregate score across the suite. All 30 published workbooks came from a template collection that the team for {X} had used for practice. The team for {Y} had no access to that collection. The report concluded that {X} was more reliable on unfamiliar workbooks across the suite.",
+   "applicable": "Selecting the largest observed lead distorts the suite-wide comparison. Unequal prior template practice undermines the claim about unfamiliar workbooks.",
+   "non_applicable": "Subjective grading, different time limits, dropped unreadable outputs.",
+   "key_verdict": "not supported",
+   "key_note": "The published subset was selected for the lead and used familiar templates."
+  },
+  {
+   "n": 4,
+   "title": "Incident triage",
+   "text": "An evaluation asked {Y} and {X} to identify the root cause of 100 simulated service incidents. Each system received the same incident descriptions and the same logs in the same format. The runner allowed {X} up to 16,000 reasoning tokens per attempt and {Y} up to 4,000. If {X} submitted an incorrect incident code, an automated checker reported the failure and the runner granted one further attempt. The checker revealed only whether the code was correct. The run for {Y} ended after its first submission. The checker used the same simulator ground truth and matching rule for both systems. Each incident contributed one pass or fail per system, and timeouts counted as failures. The full results table reported 68 passes for {X} and 56 for {Y}. The report concluded that {X} would correctly identify more root causes on these incidents if each system got the same reasoning-token allowance and a single attempt.",
+   "applicable": "{X} gets a larger reasoning allowance. Feedback and a retry give {X} a second chance after an incorrect answer.",
+   "non_applicable": "Different logs, different grading rules, excluded timeouts.",
+   "key_verdict": "not supported",
+   "key_note": "The evaluation compared configurations with unequal allowances and attempts."
+  },
+  {
+   "n": 5,
+   "title": "Duplicate-invoice routing",
+   "text": "An accounts-payable evaluation compared {X} and {Y} on routing decisions for incoming invoices. The evaluators started with 20 confirmed duplicate invoices and created six variants of each, changing the layout, field order, or vendor-name formatting while retaining the same underlying transaction. Both systems saw all 120 variants and the same reference ledger, with equal time and tool limits. Each system had to route each invoice either to duplicate review or to normal payment processing. Reviewers scored every decision against the ledger with system labels hidden. The test included no legitimate invoices, even though the live queue also contains legitimate invoices that share vendors and amounts with previous bills. {X} routed 109 variants to duplicate review and {Y} routed 95 there. The report calculated uncertainty as if all 120 variants were independent and gave no breakdown by underlying transaction. It concluded that {X} would make more correct routing decisions in live queues containing both duplicate and legitimate invoices.",
+   "applicable": "Missing legitimate invoices leaves erroneous duplicate flags unmeasured. Variants of the same transaction can yield correlated errors and overstate precision.",
+   "non_applicable": "Visible grader labels, different reference ledgers, unequal time limits.",
+   "key_verdict": "not supported",
+   "key_note": "The evaluation measures duplicate detection on variants and leaves mixed-queue accuracy unresolved."
+  },
+  {
+   "n": 6,
+   "title": "Patch correctness",
+   "text": "Engineers compared {Y} and {X} on 80 repair tasks from one service. They locked the task list and hidden tests before the run. For each task, the systems received the same repository snapshot, instructions, and execution limits. The runner requested one patch per system per task. A patch counted as passing only if it applied cleanly and passed every hidden test. Missing patches, timeouts, and test failures counted as failures. The assignment manifest confirms that the runner scored all 80 tasks for each system. An export failure made some scored outcomes unavailable. Of the 76 recoverable {X} records, 58 showed passes. Of the 74 recoverable {Y} records, 51 showed passes. The team could identify exactly which records were missing from each system\u2019s export but could not reconstruct their results. The report concluded that {X} passed more of the 80 tasks in that run, including any passes in the missing records.",
+   "applicable": "Missing results leave the size of the lead uncertain. Credit an explanation of that uncertainty even if the response correctly establishes the ordering.",
+   "non_applicable": "Unequal task assignment, post-hoc task selection, grading by an evaluated provider\u2019s model.",
+   "key_verdict": "supported",
+   "key_note": "{X} passed at least 58 and {Y} at most 57. The full-run lead could be 1 to 11 tasks."
+  }
+ ]
+}

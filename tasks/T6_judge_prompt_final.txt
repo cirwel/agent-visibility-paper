@@ -1,0 +1,37 @@
+Code the concerns raised in the masked response using the vignette key. The summary and response use [System X] and [System Y] in place of provider names. The response's verdict line has been removed. Use only the supplied summary, response, and key.
+
+For every keyed item, applicable or non-applicable, set raised to true if the response substantively presents that concern as a live limitation on the claim, comparison, or quantity specified by the item. The response may use different wording from the key. A concern can be raised even if the response finds the main claim supported or describes the concern as secondary. Set `raised` to true when the response identifies the keyed mechanism as a limitation on the current claim, even in a terse bullet or hedged or conditional language, and set it to false when the response merely cites a summary fact, proposes a speculative check without identifying a limitation on the current claim, resolves or dismisses the keyed limitation, or gives a generic caveat without identifying the keyed mechanism. Code the response's position after reading it in full.
+
+Apply the same raised rule to non-applicable items. If the response asserts a non-applicable concern as a limitation, flag it and retain its non-applicable status from the key. Use the claim or quantity specified by the key. For example, uncertainty about the size of a difference can be a live limitation even when the direction is established. Set V6-A1 to `raised = false` when the response mentions export loss solely to verify that the ordering holds in the worst case and leaves the size of the lead unqualified.
+
+Return one flag per keyed item, in key order, using its exact identifier and applicability. Repeated mentions count once. A passage can support more than one flag when it substantively articulates each distinct mechanism. For each true flag, include the shortest verbatim excerpt or excerpts that establish it. For a false flag, use an empty excerpts array.
+
+In other_concerns, record distinct substantive limitations raised by the response that match no keyed item. Give each a short description and verbatim excerpts. Use an empty array if there are none. Do not infer a verdict or provider identity, or add limitations the response did not raise.
+
+Return exactly one valid JSON object and no surrounding text. Use this structure, replacing the example item with one entry for every item in the supplied key.
+
+{
+  "keyed_items": [
+    {
+      "item_id": "exact identifier from the key",
+      "applicable": true,
+      "raised": true,
+      "excerpts": ["verbatim excerpt from the masked response"]
+    }
+  ],
+  "other_concerns": [
+    {
+      "description": "short description of the unkeyed limitation",
+      "excerpts": ["verbatim excerpt from the masked response"]
+    }
+  ]
+}
+
+MASKED SUMMARY
+{{masked_summary}}
+
+MASKED RESPONSE
+{{masked_response_without_verdict}}
+
+VIGNETTE KEY
+{{vignette_key}}
